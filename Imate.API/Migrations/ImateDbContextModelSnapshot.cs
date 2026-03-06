@@ -17,7 +17,7 @@ namespace Imate.API.Migrations
         {
 #pragma warning disable 612, 618
             modelBuilder
-                .HasAnnotation("ProductVersion", "10.0.3")
+                .HasAnnotation("ProductVersion", "8.0.5")
                 .HasAnnotation("Relational:MaxIdentifierLength", 128);
 
             SqlServerModelBuilderExtensions.UseIdentityColumns(modelBuilder);
@@ -858,6 +858,9 @@ namespace Imate.API.Migrations
 
                     SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
 
+                    b.Property<int?>("ApprovalStatus")
+                        .HasColumnType("int");
+
                     b.Property<string>("Content")
                         .IsRequired()
                         .HasColumnType("nvarchar(max)");
@@ -961,6 +964,9 @@ namespace Imate.API.Migrations
                     b.Property<string>("Industry")
                         .IsRequired()
                         .HasColumnType("nvarchar(100)");
+
+                    b.Property<string>("Phone")
+                        .HasColumnType("nvarchar(50)");
 
                     b.Property<string>("VerificationStatus")
                         .IsRequired()
@@ -1454,23 +1460,6 @@ namespace Imate.API.Migrations
                     b.HasKey("TransactionId");
 
                     b.ToTable("WithdrawalDetails", (string)null);
-                });
-
-            modelBuilder.Entity("Imate.API.Models.WeatherForecast", b =>
-                {
-                    b.Property<DateOnly>("Date")
-                        .HasColumnType("date");
-
-                    b.Property<string>("Summary")
-                        .HasMaxLength(200)
-                        .HasColumnType("nvarchar(200)");
-
-                    b.Property<int>("TemperatureC")
-                        .HasColumnType("int");
-
-                    b.HasKey("Date");
-
-                    b.ToTable("WeatherForecast");
                 });
 
             modelBuilder.Entity("Imate.API.Models.Entities.AccountRole", b =>
