@@ -758,6 +758,9 @@ namespace Imate.API.Migrations
                     b.Property<int?>("TotalRatingCount")
                         .HasColumnType("int");
 
+                    b.Property<int>("VerificationStatus")
+                        .HasColumnType("int");
+
                     b.Property<int>("Yoe")
                         .HasColumnType("int");
 
@@ -1366,7 +1369,7 @@ namespace Imate.API.Migrations
                         .HasColumnType("nvarchar(255)");
 
                     b.Property<decimal>("Price")
-                        .HasColumnType("decimal(10,2)");
+                        .HasColumnType("decimal(18,2)");
 
                     b.HasKey("Id");
 
