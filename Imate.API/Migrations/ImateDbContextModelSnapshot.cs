@@ -1455,6 +1455,694 @@ namespace Imate.API.Migrations
                     b.HasKey("Id");
 
                     b.ToTable("Slots", (string)null);
+
+                    b.HasData(
+                        new
+                        {
+                            Id = 1,
+                            DayOfWeek = 0,
+                            EndTime = new TimeOnly(9, 0, 0),
+                            StartTime = new TimeOnly(8, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 2,
+                            DayOfWeek = 0,
+                            EndTime = new TimeOnly(10, 0, 0),
+                            StartTime = new TimeOnly(9, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 3,
+                            DayOfWeek = 0,
+                            EndTime = new TimeOnly(11, 0, 0),
+                            StartTime = new TimeOnly(10, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 4,
+                            DayOfWeek = 0,
+                            EndTime = new TimeOnly(12, 0, 0),
+                            StartTime = new TimeOnly(11, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 5,
+                            DayOfWeek = 0,
+                            EndTime = new TimeOnly(13, 0, 0),
+                            StartTime = new TimeOnly(12, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 6,
+                            DayOfWeek = 0,
+                            EndTime = new TimeOnly(14, 0, 0),
+                            StartTime = new TimeOnly(13, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 7,
+                            DayOfWeek = 0,
+                            EndTime = new TimeOnly(15, 0, 0),
+                            StartTime = new TimeOnly(14, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 8,
+                            DayOfWeek = 0,
+                            EndTime = new TimeOnly(16, 0, 0),
+                            StartTime = new TimeOnly(15, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 9,
+                            DayOfWeek = 0,
+                            EndTime = new TimeOnly(17, 0, 0),
+                            StartTime = new TimeOnly(16, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 10,
+                            DayOfWeek = 0,
+                            EndTime = new TimeOnly(18, 0, 0),
+                            StartTime = new TimeOnly(17, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 11,
+                            DayOfWeek = 0,
+                            EndTime = new TimeOnly(19, 0, 0),
+                            StartTime = new TimeOnly(18, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 12,
+                            DayOfWeek = 0,
+                            EndTime = new TimeOnly(20, 0, 0),
+                            StartTime = new TimeOnly(19, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 13,
+                            DayOfWeek = 0,
+                            EndTime = new TimeOnly(21, 0, 0),
+                            StartTime = new TimeOnly(20, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 14,
+                            DayOfWeek = 0,
+                            EndTime = new TimeOnly(22, 0, 0),
+                            StartTime = new TimeOnly(21, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 15,
+                            DayOfWeek = 1,
+                            EndTime = new TimeOnly(9, 0, 0),
+                            StartTime = new TimeOnly(8, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 16,
+                            DayOfWeek = 1,
+                            EndTime = new TimeOnly(10, 0, 0),
+                            StartTime = new TimeOnly(9, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 17,
+                            DayOfWeek = 1,
+                            EndTime = new TimeOnly(11, 0, 0),
+                            StartTime = new TimeOnly(10, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 18,
+                            DayOfWeek = 1,
+                            EndTime = new TimeOnly(12, 0, 0),
+                            StartTime = new TimeOnly(11, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 19,
+                            DayOfWeek = 1,
+                            EndTime = new TimeOnly(13, 0, 0),
+                            StartTime = new TimeOnly(12, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 20,
+                            DayOfWeek = 1,
+                            EndTime = new TimeOnly(14, 0, 0),
+                            StartTime = new TimeOnly(13, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 21,
+                            DayOfWeek = 1,
+                            EndTime = new TimeOnly(15, 0, 0),
+                            StartTime = new TimeOnly(14, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 22,
+                            DayOfWeek = 1,
+                            EndTime = new TimeOnly(16, 0, 0),
+                            StartTime = new TimeOnly(15, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 23,
+                            DayOfWeek = 1,
+                            EndTime = new TimeOnly(17, 0, 0),
+                            StartTime = new TimeOnly(16, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 24,
+                            DayOfWeek = 1,
+                            EndTime = new TimeOnly(18, 0, 0),
+                            StartTime = new TimeOnly(17, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 25,
+                            DayOfWeek = 1,
+                            EndTime = new TimeOnly(19, 0, 0),
+                            StartTime = new TimeOnly(18, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 26,
+                            DayOfWeek = 1,
+                            EndTime = new TimeOnly(20, 0, 0),
+                            StartTime = new TimeOnly(19, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 27,
+                            DayOfWeek = 1,
+                            EndTime = new TimeOnly(21, 0, 0),
+                            StartTime = new TimeOnly(20, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 28,
+                            DayOfWeek = 1,
+                            EndTime = new TimeOnly(22, 0, 0),
+                            StartTime = new TimeOnly(21, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 29,
+                            DayOfWeek = 2,
+                            EndTime = new TimeOnly(9, 0, 0),
+                            StartTime = new TimeOnly(8, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 30,
+                            DayOfWeek = 2,
+                            EndTime = new TimeOnly(10, 0, 0),
+                            StartTime = new TimeOnly(9, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 31,
+                            DayOfWeek = 2,
+                            EndTime = new TimeOnly(11, 0, 0),
+                            StartTime = new TimeOnly(10, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 32,
+                            DayOfWeek = 2,
+                            EndTime = new TimeOnly(12, 0, 0),
+                            StartTime = new TimeOnly(11, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 33,
+                            DayOfWeek = 2,
+                            EndTime = new TimeOnly(13, 0, 0),
+                            StartTime = new TimeOnly(12, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 34,
+                            DayOfWeek = 2,
+                            EndTime = new TimeOnly(14, 0, 0),
+                            StartTime = new TimeOnly(13, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 35,
+                            DayOfWeek = 2,
+                            EndTime = new TimeOnly(15, 0, 0),
+                            StartTime = new TimeOnly(14, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 36,
+                            DayOfWeek = 2,
+                            EndTime = new TimeOnly(16, 0, 0),
+                            StartTime = new TimeOnly(15, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 37,
+                            DayOfWeek = 2,
+                            EndTime = new TimeOnly(17, 0, 0),
+                            StartTime = new TimeOnly(16, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 38,
+                            DayOfWeek = 2,
+                            EndTime = new TimeOnly(18, 0, 0),
+                            StartTime = new TimeOnly(17, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 39,
+                            DayOfWeek = 2,
+                            EndTime = new TimeOnly(19, 0, 0),
+                            StartTime = new TimeOnly(18, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 40,
+                            DayOfWeek = 2,
+                            EndTime = new TimeOnly(20, 0, 0),
+                            StartTime = new TimeOnly(19, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 41,
+                            DayOfWeek = 2,
+                            EndTime = new TimeOnly(21, 0, 0),
+                            StartTime = new TimeOnly(20, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 42,
+                            DayOfWeek = 2,
+                            EndTime = new TimeOnly(22, 0, 0),
+                            StartTime = new TimeOnly(21, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 43,
+                            DayOfWeek = 3,
+                            EndTime = new TimeOnly(9, 0, 0),
+                            StartTime = new TimeOnly(8, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 44,
+                            DayOfWeek = 3,
+                            EndTime = new TimeOnly(10, 0, 0),
+                            StartTime = new TimeOnly(9, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 45,
+                            DayOfWeek = 3,
+                            EndTime = new TimeOnly(11, 0, 0),
+                            StartTime = new TimeOnly(10, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 46,
+                            DayOfWeek = 3,
+                            EndTime = new TimeOnly(12, 0, 0),
+                            StartTime = new TimeOnly(11, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 47,
+                            DayOfWeek = 3,
+                            EndTime = new TimeOnly(13, 0, 0),
+                            StartTime = new TimeOnly(12, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 48,
+                            DayOfWeek = 3,
+                            EndTime = new TimeOnly(14, 0, 0),
+                            StartTime = new TimeOnly(13, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 49,
+                            DayOfWeek = 3,
+                            EndTime = new TimeOnly(15, 0, 0),
+                            StartTime = new TimeOnly(14, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 50,
+                            DayOfWeek = 3,
+                            EndTime = new TimeOnly(16, 0, 0),
+                            StartTime = new TimeOnly(15, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 51,
+                            DayOfWeek = 3,
+                            EndTime = new TimeOnly(17, 0, 0),
+                            StartTime = new TimeOnly(16, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 52,
+                            DayOfWeek = 3,
+                            EndTime = new TimeOnly(18, 0, 0),
+                            StartTime = new TimeOnly(17, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 53,
+                            DayOfWeek = 3,
+                            EndTime = new TimeOnly(19, 0, 0),
+                            StartTime = new TimeOnly(18, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 54,
+                            DayOfWeek = 3,
+                            EndTime = new TimeOnly(20, 0, 0),
+                            StartTime = new TimeOnly(19, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 55,
+                            DayOfWeek = 3,
+                            EndTime = new TimeOnly(21, 0, 0),
+                            StartTime = new TimeOnly(20, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 56,
+                            DayOfWeek = 3,
+                            EndTime = new TimeOnly(22, 0, 0),
+                            StartTime = new TimeOnly(21, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 57,
+                            DayOfWeek = 4,
+                            EndTime = new TimeOnly(9, 0, 0),
+                            StartTime = new TimeOnly(8, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 58,
+                            DayOfWeek = 4,
+                            EndTime = new TimeOnly(10, 0, 0),
+                            StartTime = new TimeOnly(9, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 59,
+                            DayOfWeek = 4,
+                            EndTime = new TimeOnly(11, 0, 0),
+                            StartTime = new TimeOnly(10, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 60,
+                            DayOfWeek = 4,
+                            EndTime = new TimeOnly(12, 0, 0),
+                            StartTime = new TimeOnly(11, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 61,
+                            DayOfWeek = 4,
+                            EndTime = new TimeOnly(13, 0, 0),
+                            StartTime = new TimeOnly(12, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 62,
+                            DayOfWeek = 4,
+                            EndTime = new TimeOnly(14, 0, 0),
+                            StartTime = new TimeOnly(13, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 63,
+                            DayOfWeek = 4,
+                            EndTime = new TimeOnly(15, 0, 0),
+                            StartTime = new TimeOnly(14, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 64,
+                            DayOfWeek = 4,
+                            EndTime = new TimeOnly(16, 0, 0),
+                            StartTime = new TimeOnly(15, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 65,
+                            DayOfWeek = 4,
+                            EndTime = new TimeOnly(17, 0, 0),
+                            StartTime = new TimeOnly(16, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 66,
+                            DayOfWeek = 4,
+                            EndTime = new TimeOnly(18, 0, 0),
+                            StartTime = new TimeOnly(17, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 67,
+                            DayOfWeek = 4,
+                            EndTime = new TimeOnly(19, 0, 0),
+                            StartTime = new TimeOnly(18, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 68,
+                            DayOfWeek = 4,
+                            EndTime = new TimeOnly(20, 0, 0),
+                            StartTime = new TimeOnly(19, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 69,
+                            DayOfWeek = 4,
+                            EndTime = new TimeOnly(21, 0, 0),
+                            StartTime = new TimeOnly(20, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 70,
+                            DayOfWeek = 4,
+                            EndTime = new TimeOnly(22, 0, 0),
+                            StartTime = new TimeOnly(21, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 71,
+                            DayOfWeek = 5,
+                            EndTime = new TimeOnly(9, 0, 0),
+                            StartTime = new TimeOnly(8, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 72,
+                            DayOfWeek = 5,
+                            EndTime = new TimeOnly(10, 0, 0),
+                            StartTime = new TimeOnly(9, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 73,
+                            DayOfWeek = 5,
+                            EndTime = new TimeOnly(11, 0, 0),
+                            StartTime = new TimeOnly(10, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 74,
+                            DayOfWeek = 5,
+                            EndTime = new TimeOnly(12, 0, 0),
+                            StartTime = new TimeOnly(11, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 75,
+                            DayOfWeek = 5,
+                            EndTime = new TimeOnly(13, 0, 0),
+                            StartTime = new TimeOnly(12, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 76,
+                            DayOfWeek = 5,
+                            EndTime = new TimeOnly(14, 0, 0),
+                            StartTime = new TimeOnly(13, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 77,
+                            DayOfWeek = 5,
+                            EndTime = new TimeOnly(15, 0, 0),
+                            StartTime = new TimeOnly(14, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 78,
+                            DayOfWeek = 5,
+                            EndTime = new TimeOnly(16, 0, 0),
+                            StartTime = new TimeOnly(15, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 79,
+                            DayOfWeek = 5,
+                            EndTime = new TimeOnly(17, 0, 0),
+                            StartTime = new TimeOnly(16, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 80,
+                            DayOfWeek = 5,
+                            EndTime = new TimeOnly(18, 0, 0),
+                            StartTime = new TimeOnly(17, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 81,
+                            DayOfWeek = 5,
+                            EndTime = new TimeOnly(19, 0, 0),
+                            StartTime = new TimeOnly(18, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 82,
+                            DayOfWeek = 5,
+                            EndTime = new TimeOnly(20, 0, 0),
+                            StartTime = new TimeOnly(19, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 83,
+                            DayOfWeek = 5,
+                            EndTime = new TimeOnly(21, 0, 0),
+                            StartTime = new TimeOnly(20, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 84,
+                            DayOfWeek = 5,
+                            EndTime = new TimeOnly(22, 0, 0),
+                            StartTime = new TimeOnly(21, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 85,
+                            DayOfWeek = 6,
+                            EndTime = new TimeOnly(9, 0, 0),
+                            StartTime = new TimeOnly(8, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 86,
+                            DayOfWeek = 6,
+                            EndTime = new TimeOnly(10, 0, 0),
+                            StartTime = new TimeOnly(9, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 87,
+                            DayOfWeek = 6,
+                            EndTime = new TimeOnly(11, 0, 0),
+                            StartTime = new TimeOnly(10, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 88,
+                            DayOfWeek = 6,
+                            EndTime = new TimeOnly(12, 0, 0),
+                            StartTime = new TimeOnly(11, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 89,
+                            DayOfWeek = 6,
+                            EndTime = new TimeOnly(13, 0, 0),
+                            StartTime = new TimeOnly(12, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 90,
+                            DayOfWeek = 6,
+                            EndTime = new TimeOnly(14, 0, 0),
+                            StartTime = new TimeOnly(13, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 91,
+                            DayOfWeek = 6,
+                            EndTime = new TimeOnly(15, 0, 0),
+                            StartTime = new TimeOnly(14, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 92,
+                            DayOfWeek = 6,
+                            EndTime = new TimeOnly(16, 0, 0),
+                            StartTime = new TimeOnly(15, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 93,
+                            DayOfWeek = 6,
+                            EndTime = new TimeOnly(17, 0, 0),
+                            StartTime = new TimeOnly(16, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 94,
+                            DayOfWeek = 6,
+                            EndTime = new TimeOnly(18, 0, 0),
+                            StartTime = new TimeOnly(17, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 95,
+                            DayOfWeek = 6,
+                            EndTime = new TimeOnly(19, 0, 0),
+                            StartTime = new TimeOnly(18, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 96,
+                            DayOfWeek = 6,
+                            EndTime = new TimeOnly(20, 0, 0),
+                            StartTime = new TimeOnly(19, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 97,
+                            DayOfWeek = 6,
+                            EndTime = new TimeOnly(21, 0, 0),
+                            StartTime = new TimeOnly(20, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 98,
+                            DayOfWeek = 6,
+                            EndTime = new TimeOnly(22, 0, 0),
+                            StartTime = new TimeOnly(21, 0, 0)
+                        });
                 });
 
             modelBuilder.Entity("Imate.API.Models.Entities.SubscriptionPackage", b =>
