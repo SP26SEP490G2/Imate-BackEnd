@@ -2506,6 +2506,39 @@ namespace Imate.API.Migrations
                             Description = "Tỉ lệ tiền đảm bảo (%)",
                             Key = "GUARANTEE_DEPOSIT_RATE",
                             Value = "20.0"
+
+                        },
+                        new
+                        {
+                            Id = 20,
+                            CreatedAt = new DateTimeOffset(new DateTime(2026, 4, 29, 0, 0, 0, 0, DateTimeKind.Unspecified), new TimeSpan(0, 0, 0, 0, 0)),
+                            Description = "Số lượt (token) tiêu thụ mỗi lần phân tích CV",
+                            Key = "ANALYSE_CV_COST_POINT",
+                            Value = "1"
+                        },
+                        new
+                        {
+                            Id = 21,
+                            CreatedAt = new DateTimeOffset(new DateTime(2026, 4, 29, 17, 22, 3, 300, DateTimeKind.Unspecified).AddTicks(2557), new TimeSpan(0, 0, 0, 0, 0)),
+                            Description = "Số tiền nạp tối đa (VNĐ)",
+                            Key = "MAX_DEPOSIT_AMOUNT",
+                            Value = "10000000"
+                        },
+                        new
+                        {
+                            Id = 22,
+                            CreatedAt = new DateTimeOffset(new DateTime(2026, 4, 30, 2, 52, 7, 724, DateTimeKind.Unspecified).AddTicks(4448), new TimeSpan(0, 0, 0, 0, 0)),
+                            Description = "Thời gian timeout thanh toán nạp tiền (phút)",
+                            Key = "DEPOSIT_TIMEOUT_MINUTES",
+                            Value = "5"
+                        },
+                        new
+                        {
+                            Id = 23,
+                            CreatedAt = new DateTimeOffset(new DateTime(2026, 4, 30, 2, 52, 7, 724, DateTimeKind.Unspecified).AddTicks(4456), new TimeSpan(0, 0, 0, 0, 0)),
+                            Description = "Thời gian tự động hoàn tiền nếu chưa xử lý (giờ)",
+                            Key = "WITHDRAWAL_AUTO_REFUND_HOURS",
+                            Value = "48"
                         });
                 });
 
