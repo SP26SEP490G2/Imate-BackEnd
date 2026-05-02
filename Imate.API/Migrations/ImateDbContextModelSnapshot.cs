@@ -1029,6 +1029,183 @@ namespace Imate.API.Migrations
                         });
                 });
 
+            modelBuilder.Entity("Imate.API.Models.Entities.PositionSkill", b =>
+                {
+                    b.Property<int>("PositionId")
+                        .HasColumnType("int");
+
+                    b.Property<int>("SkillId")
+                        .HasColumnType("int");
+
+                    b.HasKey("PositionId", "SkillId");
+
+                    b.HasIndex("SkillId");
+
+                    b.ToTable("PositionSkills", (string)null);
+
+                    b.HasData(
+                        new
+                        {
+                            PositionId = 1,
+                            SkillId = 1
+                        },
+                        new
+                        {
+                            PositionId = 1,
+                            SkillId = 2
+                        },
+                        new
+                        {
+                            PositionId = 1,
+                            SkillId = 3
+                        },
+                        new
+                        {
+                            PositionId = 1,
+                            SkillId = 8
+                        },
+                        new
+                        {
+                            PositionId = 1,
+                            SkillId = 9
+                        },
+                        new
+                        {
+                            PositionId = 1,
+                            SkillId = 10
+                        },
+                        new
+                        {
+                            PositionId = 2,
+                            SkillId = 4
+                        },
+                        new
+                        {
+                            PositionId = 2,
+                            SkillId = 5
+                        },
+                        new
+                        {
+                            PositionId = 2,
+                            SkillId = 6
+                        },
+                        new
+                        {
+                            PositionId = 2,
+                            SkillId = 7
+                        },
+                        new
+                        {
+                            PositionId = 3,
+                            SkillId = 1
+                        },
+                        new
+                        {
+                            PositionId = 3,
+                            SkillId = 2
+                        },
+                        new
+                        {
+                            PositionId = 3,
+                            SkillId = 4
+                        },
+                        new
+                        {
+                            PositionId = 3,
+                            SkillId = 5
+                        },
+                        new
+                        {
+                            PositionId = 3,
+                            SkillId = 6
+                        },
+                        new
+                        {
+                            PositionId = 3,
+                            SkillId = 7
+                        },
+                        new
+                        {
+                            PositionId = 3,
+                            SkillId = 8
+                        },
+                        new
+                        {
+                            PositionId = 3,
+                            SkillId = 9
+                        },
+                        new
+                        {
+                            PositionId = 4,
+                            SkillId = 2
+                        },
+                        new
+                        {
+                            PositionId = 4,
+                            SkillId = 4
+                        },
+                        new
+                        {
+                            PositionId = 4,
+                            SkillId = 5
+                        },
+                        new
+                        {
+                            PositionId = 4,
+                            SkillId = 6
+                        },
+                        new
+                        {
+                            PositionId = 5,
+                            SkillId = 3
+                        },
+                        new
+                        {
+                            PositionId = 5,
+                            SkillId = 9
+                        },
+                        new
+                        {
+                            PositionId = 5,
+                            SkillId = 10
+                        },
+                        new
+                        {
+                            PositionId = 6,
+                            SkillId = 3
+                        },
+                        new
+                        {
+                            PositionId = 6,
+                            SkillId = 9
+                        },
+                        new
+                        {
+                            PositionId = 7,
+                            SkillId = 2
+                        },
+                        new
+                        {
+                            PositionId = 7,
+                            SkillId = 3
+                        },
+                        new
+                        {
+                            PositionId = 7,
+                            SkillId = 4
+                        },
+                        new
+                        {
+                            PositionId = 7,
+                            SkillId = 9
+                        },
+                        new
+                        {
+                            PositionId = 8,
+                            SkillId = 9
+                        });
+                });
+
             modelBuilder.Entity("Imate.API.Models.Entities.PracticeTestAnswer", b =>
                 {
                     b.Property<int>("Id")
@@ -2978,6 +3155,25 @@ namespace Imate.API.Migrations
                     b.Navigation("Skill");
                 });
 
+            modelBuilder.Entity("Imate.API.Models.Entities.PositionSkill", b =>
+                {
+                    b.HasOne("Imate.API.Models.Entities.Position", "Position")
+                        .WithMany("PositionSkills")
+                        .HasForeignKey("PositionId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.HasOne("Imate.API.Models.Entities.Skill", "Skill")
+                        .WithMany("PositionSkills")
+                        .HasForeignKey("SkillId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("Position");
+
+                    b.Navigation("Skill");
+                });
+
             modelBuilder.Entity("Imate.API.Models.Entities.PracticeTestAnswer", b =>
                 {
                     b.HasOne("Imate.API.Models.Entities.PracticeTestSession", "PracticeTestSession")
@@ -3384,6 +3580,8 @@ namespace Imate.API.Migrations
 
                     b.Navigation("MentorPositions");
 
+                    b.Navigation("PositionSkills");
+
                     b.Navigation("QuestionPositions");
                 });
 
@@ -3417,6 +3615,8 @@ namespace Imate.API.Migrations
                     b.Navigation("JobSkills");
 
                     b.Navigation("MentorSkills");
+
+                    b.Navigation("PositionSkills");
 
                     b.Navigation("QuestionSkills");
                 });
